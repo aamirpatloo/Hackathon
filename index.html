@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSphere | Student Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <h1>EduSphere</h1>
+            </div>
+            
+            <div class="menu-category">Main</div>
+            <a href="#" class="menu-item active" data-page="dashboard">
+                <i class="fas fa-home"></i>
+                <span>Dashboard</span>
+            </a>
+            
+            <div class="menu-category">Academic</div>
+            <a href="#" class="menu-item" data-page="students">
+                <i class="fas fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+            
+            <a href="#" class="menu-item" data-page="faculty">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span>Faculty</span>
+            </a>
+            
+            <a href="#" class="menu-item">
+                <i class="fas fa-book"></i>
+                <span>Courses</span>
+            </a>
+            
+            <a href="#" class="menu-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Schedule</span>
+            </a>
+            
+            <a href="#" class="menu-item">
+                <i class="fas fa-chart-line"></i>
+                <span>Performance</span>
+            </a>
+            
+            <div class="menu-category">Administration</div>
+            <a href="#" class="menu-item">
+                <i class="fas fa-tasks"></i>
+                <span>Assignments</span>
+            </a>
+            
+            <a href="#" class="menu-item">
+                <i class="fas fa-comments"></i>
+                <span>Communication</span>
+            </a>
+            
+            <a href="#" class="menu-item">
+                <i class="fas fa-file-invoice"></i>
+                <span>Fee Management</span>
+            </a>
+            
+            <a href="#" class="menu-item">
+                <i class="fas fa-clipboard-list"></i>
+                <span>Attendance</span>
+            </a>
+            
+            <a href="#" class="menu-item">
+                <i class="fas fa-cog"></i>
+                <span>Settings</span>
+            </a>
+        </div>
+        
+        <!-- Main Content - Admin Dashboard -->
+        <div class="main-content" id="admin-dashboard">
+            <div class="header">
+                <div class="welcome">
+                    <h2>Welcome, Professor Johnson</h2>
+                    <p>Here's what's happening with your campus today</p>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search..." aria-label="Search">
+                    </div>
+                    
+                    <div class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    
+                    <div class="user-profile">
+                        <div class="user-avatar">MJ</div>
+                        <div class="user-info">
+                            <div class="user-name">Michael Johnson</div>
+                            <div class="user-role">Administrator</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Stats Dashboard -->
+            <div class="dashboard-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Total Students</div>
+                        <div class="card-icon bg-primary">
+                            <i class="fas fa-users"></i>
+                        </div>
+                    </div>
+                    <div class="stat-number">1,248</div>
+                    <div class="stat-desc">+12% from last month</div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Attendance Rate</div>
+                        <div class="card-icon bg-success">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                    </div>
+                    <div class="stat-number">94.3%</div>
+                    <div class="stat-desc">+2.5% from last week</div>
+                </div>
+                
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">schedule events</div>
+                        <div class="card-icon bg-danger">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                    </div>
+                    <div class="stat-number">7</div>
+                    <div class="stat-desc">2 due this week</div>
+                </div>
+            </div>
+            
+            <!-- New Features Section (Replacing Campus Map) -->
+            <div class="features-container">
+                <!-- Upcoming Events -->
+                <div class="feature-card">
+                    <h3>Upcoming Events</h3>
+                    <div class="event-item">
+                        <div class="event-date">
+                            <div class="event-day">15</div>
+                            <div class="event-month">Sep</div>
+                        </div>
+                        <div class="event-content">
+                            <h4>Faculty Meeting</h4>
+                            <p>Quarterly review and planning session</p>
+                            <div class="event-time">
+                                <i class="fas fa-clock"></i> 10:00 AM - 12:00 PM
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="event-item">
+                        <div class="event-date">
+                            <div class="event-day">18</div>
+                            <div class="event-month">Sep</div>
+                        </div>
+                        <div class="event-content">
+                            <h4>Mid-Term Exams</h4>
+                            <p>Computer Science and Engineering</p>
+                            <div class="event-time">
+                                <i class="fas fa-clock"></i> 9:00 AM - 11:00 AM
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="event-item">
+                        <div class="event-date">
+                            <div class="event-day">22</div>
+                            <div class="event-month">Sep</div>
+                        </div>
+                        <div class="event-content">
+                            <h4>Career Fair</h4>
+                            <p>Annual campus career fair for graduates</p>
+                            <div class="event-time">
+                                <i class="fas fa-clock"></i> 1:00 PM - 5:00 PM
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="btn btn-secondary" style="width: 100%; margin-top: 10px;">
+                        View All Events
+                    </a>
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="feature-card">
+                    <h3>Quick Actions</h3>
+                    <div class="actions-grid">
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Add Student</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Take Attendance</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-book"></i>
+                            <span>Create Assignment</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Generate Report</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-bell"></i>
+                            <span>Send Notification</span>
+                        </a>
+                        <a href="#" class="action-btn">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Schedule Event</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Charts and Analytics -->
+            <div class="charts-container">
+                <div class="chart-card">
+                    <h3>Performance Trends</h3>
+                    <div class="graph-container">
+                        <div class="line-graph">
+                            <div class="data-point">
+                                <div class="data-point-value">88</div>
+                                <div class="data-point-bar" style="height: 176px;"></div>
+                                <div class="data-point-label">Jan</div>
+                            </div>
+                            <div class="data-point">
+                                <div class="data-point-value">90</div>
+                                <div class="data-point-bar" style="height: 180px;"></div>
+                                <div class="data-point-label">Feb</div>
+                            </div>
+                            <div class="data-point">
+                                <div class="data-point-value">92</div>
+                                <div class="data-point-bar" style="height: 184px;"></div>
+                                <div class="data-point-label">Mar</div>
+                            </div>
+                            <div class="data-point">
+                                <div class="data-point-value">91</div>
+                                <div class="data-point-bar" style="height: 182px;"></div>
+                                <div class="data-point-label">Apr</div>
+                            </div>
+                            <div class="data-point">
+                                <div class="data-point-value">94</div>
+                                <div class="data-point-bar" style="height: 188px;"></div>
+                                <div class="data-point-label">May</div>
+                            </div>
+                            <div class="data-point">
+                                <div class="data-point-value">95</div>
+                                <div class="data-point-bar" style="height: 190px;"></div>
+                                <div class="data-point-label">Jun</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chart-card">
+                    <h3>Department Distribution</h3>
+                    <canvas id="departmentChart" height="250"></canvas>
+                    <div class="graph-legend">
+                        <div class="legend-item">
+                            <div class="legend-color" style="background: #4361ee;"></div>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color" style="background: #4cc9f0;"></div>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color" style="background: #f72585;"></div>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color" style="background: #ffba08;"></div>
+                        </div>
+                        <div class="legend-item">
+                            <div class="legend-color" style="background: #4895ef;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Student List -->
+            <div class="student-list">
+                <div class="card-header">
+                    <div class="card-title">Student Directory</div>
+                    <a href="#add-student" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> Add New Student
+                    </a>
+                </div>
+                
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Course</th>
+                                <th>Enrollment Date</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>S001</td>
+                                <td>John Smith</td>
+                                <td>Computer Science</td>
+                                <td>Sep 12, 2025</td>
+                                <td><span class="status status-active">Active</span></td>
+                                <td>
+                                    <a href="#" class="action-btn-small btn-view">View</a>
+                                    <a href="#" class="action-btn-small btn-edit">Edit</a>
+                                    <a href="#" class="action-btn-small btn-delete">Delete</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>S002</td>
+                                <td>Emily Johnson</td>
+                                <td>Business Administration</td>
+                                <td>Aug 28, 2025</td>
+                                <td><span class="status status-active">Active</span></td>
+                                <td>
+                                    <a href="#" class="action-btn-small btn-view">View</a>
+                                    <a href="#" class="action-btn-small btn-edit">Edit</a>
+                                    <a href="#" class="action-btn-small btn-delete">Delete</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>S003</td>
+                                <td>Michael Brown</td>
+                                <td>Electrical Engineering</td>
+                                <td>Sep 5, 2025</td>
+                                <td><span class="status status-inactive">Inactive</span></td>
+                                <td>
+                                    <a href="#" class="action-btn-small btn-view">View</a>
+                                    <a href="#" class="action-btn-small btn-edit">Edit</a>
+                                    <a href="#" class="action-btn-small btn-delete">Delete</a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>S004</td>
+                                <td>Sarah Williams</td>
+                                <td>Psychology</td>
+                                <td>Aug 15, 2025</td>
+                                <td><span class="status status-active">Active</span></td>
+                                <td>
+                                    <a href="#" class="action-btn-small btn-view">View</a>
+                                    <a href="#" class="action-btn-small btn-edit">Edit</a>
+                                    <a href="#" class="action-btn-small btn-delete">Delete</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- AI Success Predictor -->
+            <div class="ai-predictor">
+                <h3>AI Student Success Predictor</h3>
+                <p>Identify students who might need additional support</p>
+                
+                <div class="predictor-visual">
+                    <i class="fas fa-brain brain-icon"></i>
+                </div>
+                
+                <div class="form-group">
+                    <label for="studentSelect">Select Student to Analyze</label>
+                    <select id="studentSelect">
+                        <option value="">-- Select a student --</option>
+                        <option value="S001">John Smith (Computer Science)</option>
+                        <option value="S002">Emily Johnson (Business Administration)</option>
+                        <option value="S003">Michael Brown (Electrical Engineering)</option>
+                        <option value="S004">Sarah Williams (Psychology)</option>
+                    </select>
+                </div>
+                
+                <a href="#" class="btn btn-primary">
+                    Run Analysis
+                </a>
+            </div>
+            
+            <!-- Recent Activity -->
+            <div class="chart-card">
+                <h3>Recent Activity</h3>
+                
+                <ul class="activity-list">
+                    <li class="activity-item">
+                        <div class="activity-icon bg-primary">
+                            <i class="fas fa-user-plus"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>New Student Registration</h4>
+                            <p>Sarah Johnson registered for Advanced Mathematics</p>
+                            <small>2 hours ago</small>
+                        </div>
+                    </li>
+                    
+                    <li class="activity-item">
+                        <div class="activity-icon bg-success">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Assignment Submitted</h4>
+                            <p>Physics assignment submitted by 85% of students</p>
+                            <small>5 hours ago</small>
+                        </div>
+                    </li>
+                    
+                    <li class="activity-item">
+                        <div class="activity-icon bg-warning">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="activity-content">
+                            <h4>Low Attendance Alert</h4>
+                            <p>5 students with attendance below 70% in Computer Science</p>
+                            <small>Yesterday</small>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Student Portal Content (Initially Hidden) -->
+        <div class="main-content" id="student-portal" style="display: none;">
+            <a href="#" class="back-to-dashboard" id="back-to-dashboard">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </a>
+            
+            <header class="student-portal-header">
+                <div class="student-portal-header-top">
+                    <div class="student-portal-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h1>EduSphere</h1>
+                    </div>
+                    <div class="student-portal-user-info">
+                        <div class="student-portal-avatar">RS</div>
+                        <div>
+                            <div>Rahul Sharma</div>
+                            <div style="font-size: 12px;">Computer Science - 4th Year</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="student-portal-welcome-text">
+                    <h2>Welcome to Your Self-Service Portal</h2>
+                    <p>Access all your academic information and services in one place</p>
+                </div>
+            </header>
+
+            <div class="student-portal-dashboard-grid">
+                <div class="student-portal-card">
+                    <div class="student-portal-card-header">
+                        <div class="student-portal-card-title">EduSphere</div>
+                        <div class="student-portal-card-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                    </div>
+                    <ul class="student-portal-nav-items">
+                        <li class="student-portal-nav-item active" data-target="profile">
+                            <i class="fas fa-user-circle"></i>
+                            <span>Profile</span>
+                        </li>
+                        <li class="student-portal-nav-item" data-target="marks">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Marks & Grades</span>
+                            <div class="student-portal-notification-indicator"></div>
+                        </li>
+                        <li class="student-portal-nav-item" data-target="library">
+                            <i class="fas fa-book"></i>
+                            <span>Library</span>
+                        </li>
+                        <li class="student-portal-nav-item" data-target="fees">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Fee Management</span>
+                        </li>
+                        <li class="student-portal-nav-item" data-target="attendance">
+                            <i class="fas fa-calendar-check"></i>
+                            <span>Attendance</span>
+                            <div class="student-portal-notification-indicator"></div>
+                        </li>
+                        <li class="student-portal-nav-item" data-target="certificates">
+                            <i class="fas fa-certificate"></i>
+                            <span>Certificates</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="student-portal-card">
+                    <div class="student-portal-card-header">
+                        <div class="student-portal-card-title">Quick Actions</div>
+                        <div class="student-portal-card-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                    <div class="student-portal-quick-actions">
+                        <button class="student-portal-action-btn">
+                            <div class="student-portal-action-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <div class="student-portal-action-name">Online Payment</div>
+                        </button>
+                        
+                        <button class="student-portal-action-btn">
+                            <div class="student-portal-action-icon">
+                                <i class="fas fa-calendar-minus"></i>
+                            </div>
+                            <div class="student-portal-action-name">Request Leave</div>
+                        </button>
+                        
+                        <button class="student-portal-action-btn">
+                            <div class="student-portal-action-icon">
+                                <i class="fas fa-receipt"></i>
+                            </div>
+                            <div class="student-portal-action-name">Print Duplicate Receipt</div>
+                        </button>
+                        
+                        <button class="student-portal-action-btn">
+                            <div class="student-portal-action-icon">
+                                <i class="fas fa-laptop"></i>
+                            </div>
+                            <div class="student-portal-action-name">Online Learning</div>
+                        </button>
+                        
+                        <button class="student-portal-action-btn">
+                            <div class="student-portal-action-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="student-portal-action-name">Request for Letters</div>
+                        </button>
+                        
+                        <button class="student-portal-action-btn">
+                            <div class="student-portal-action-icon">
+                                <i class="fas fa-file-pdf"></i>
+                            </div>
+                            <div class="student-portal-action-name">Download Report Cards</div>
+                        </button>
+                        
+                        <button class="student-portal-action-btn">
+                            <div class="student-portal-action-icon">
+                                <i class="fas fa-file-signature"></i>
+                            </div>
+                            <div class="student-portal-action-name">Anti-Ragging Form</div>
+                        </button>
+                        
+                        <button class="student-portal-action-btn">
+                            <div class="student-portal-action-icon">
+                                <i class="fas fa-comment-dots"></i>
+                            </div>
+                            <div class="student-portal-action-name">Submit Feedback</div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Panels for Dashboard Items -->
+            <div class="student-portal-content-panel" id="profile-panel">
+                <div class="student-portal-panel-header">
+                    <div class="student-portal-panel-title">Profile Information</div>
+                    <div class="student-portal-card-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+                <div class="student-portal-panel-content">
+                    <p>View and manage your personal and academic profile information.</p>
+                    <ul>
+                        <li><i class="fas fa-user"></i> Name: Rahul Sharma</li>
+                        <li><i class="fas fa-id-card"></i> Student ID: CS2021456</li>
+                        <li><i class="fas fa-book"></i> Program: Computer Science - 4th Year</li>
+                        <li><i class="fas fa-envelope"></i> Email: rahul.sharma@example.com</li>
+                        <li><i class="fas fa-phone"></i> Phone: +91 9876543210</li>
+                    </ul>
+                    <p>Use this section to update your contact information and personal details.</p>
+                </div>
+            </div>
+
+            <div class="student-portal-content-panel" id="marks-panel">
+                <div class="student-portal-panel-header">
+                    <div class="student-portal-panel-title">Marks & Grades</div>
+                    <div class="student-portal-card-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                </div>
+                <div class="student-portal-panel-content">
+                    <p>View your academic performance and grades for all completed semesters.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Semester 1: GPA 8.9</li>
+                        <li><i class="fas fa-check-circle"></i> Semester 2: GPA 9.2</li>
+                        <li><i class="fas fa-check-circle"></i> Semester 3: GPA 9.1</li>
+                        <li><i class="fas fa-check-circle"></i> Semester 4: GPA 9.4</li>
+                        <li><i class="fas fa-check-circle"></i> Semester 5: GPA 9.3</li>
+                        <li><i class="fas fa-clock"></i> Semester 6: In Progress</li>
+                    </ul>
+                    <p>You have new grade updates available. Click to view detailed marksheets.</p>
+                </div>
+            </div>
+
+            <div class="student-portal-content-panel" id="library-panel">
+                <div class="student-portal-panel-header">
+                    <div class="student-portal-panel-title">Library Resources</div>
+                    <div class="student-portal-card-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                </div>
+                <div class="student-portal-panel-content">
+                    <p>Access your library account and digital resources.</p>
+                    <ul>
+                        <li><i class="fas fa-book"></i> Currently Borrowed: 3 books</li>
+                        <li><i class="fas fa-clock"></i> Pending Returns: 1 book (Due in 5 days)</li>
+                        <li><i class="fas fa-history"></i> Borrowing History: 24 books</li>
+                        <li><i class="fas fa-search"></i> Reserved Items: 2 books</li>
+                    </ul>
+                    <p>Visit the digital library to access e-books, journals, and research databases.</p>
+                </div>
+            </div>
+
+            <div class="student-portal-content-panel" id="fees-panel">
+                <div class="student-portal-panel-header">
+                    <div class="student-portal-panel-title">Fee Management</div>
+                    <div class="student-portal-card-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                </div>
+                <div class="student-portal-panel-content">
+                    <p>Manage your tuition and other fee payments.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Semester 6 Fees: Paid</li>
+                        <li><i class="fas fa-check-circle"></i> Hostel Fees: Paid</li>
+                        <li><i class="fas fa-exclamation-circle"></i> Library Fine: ₹150 (Pending)</li>
+                        <li><i class="fas fa-check-circle"></i> Exam Fees: Paid</li>
+                    </ul>
+                    <p>You can pay pending fees online or generate payment receipts for previous transactions.</p>
+                </div>
+            </div>
+
+            <div class="student-portal-content-panel" id="attendance-panel">
+                <div class="student-portal-panel-header">
+                    <div class="student-portal-panel-title">Attendance Records</div>
+                    <div class="student-portal-card-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                </div>
+                <div class="student-portal-panel-content">
+                    <p>View your attendance records for current and previous semesters.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Advanced Algorithms: 88%</li>
+                        <li><i class="fas fa-exclamation-circle"></i> Machine Learning: 74% (Attention Needed)</li>
+                        <li><i class="fas fa-check-circle"></i> Cloud Computing: 92%</li>
+                        <li><i class="fas fa-check-circle"></i> Software Engineering: 85%</li>
+                        <li><i class="fas fa-check-circle"></i> Database Systems: 90%</li>
+                    </ul>
+                    <p>Your overall attendance for this semester is 84%. Some subjects require attention to meet the minimum 75% requirement.</p>
+                </div>
+            </div>
+
+            <div class="student-portal-content-panel" id="certificates-panel">
+                <div class="student-portal-panel-header">
+                    <div class="student-portal-panel-title">Certificates & Documents</div>
+                    <div class="student-portal-card-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                </div>
+                <div class="student-portal-panel-content">
+                    <p>Access and download your academic certificates and documents.</p>
+                    <ul>
+                        <li><i class="fas fa-download"></i> Bonafide Certificate</li>
+                        <li><i class="fas fa-download"></i> Course Completion Certificate</li>
+                        <li><i class="fas fa-download"></i> Semester-wise Marksheets</li>
+                        <li><i class="fas fa-clock"></i> Provisional Certificate (Processing)</li>
+                        <li><i class="fas fa-trophy"></i> Extra-curricular Achievement Certificates</li>
+                    </ul>
+                    <p>You can request new certificates or download already issued documents from this section.</p>
+                </div>
+            </div>
+
+            <div class="student-portal-info-section">
+                <div class="student-portal-info-content">
+                    <h3>Welcome to Your Self-Service Portal</h3>
+                    <p>This portal provides you with quick access to your key academic data and allows you to perform important actions. For example, to access your complete marks history, click on the "Marks & Grades" section. You can return to the Home Page at any time by clicking on the portal logo.</p>
+                    <p>Customize your dashboard by selecting your preferred homepage layout through the settings menu. For accessing additional features not immediately visible, use the search function or the quick links panel on the left.</p>
+                    
+                    <div class="student-portal-welcome-boxes">
+                        <div class="student-portal-welcome-box">
+                            <h3><i class="fas fa-info-circle"></i> Portal Features</h3>
+                            <p>Explore all the features available in your student portal. From academic records to financial services, everything is just a click away.</p>
+                            <p>Our intuitive interface makes it easy to navigate and find exactly what you need.</p>
+                        </div>
+                        
+                        <div class="student-portal-welcome-box">
+                            <h3><i class="fas fa-question-circle"></i> Need Help?</h3>
+                            <p>If you encounter any issues while using the portal, our support team is available 24/7 to assist you.</p>
+                            <p>Check our FAQ section for quick answers to common questions, or contact our helpdesk for personalized assistance.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="student-portal-services-grid">
+                        <div class="student-portal-service-card">
+                            <h3><i class="fas fa-money-bill-wave"></i> Payment Services</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Online Payment</li>
+                                <li><i class="fas fa-check-circle"></i> Offline Payment</li>
+                                <li><i class="fas fa-check-circle"></i> Payment History</li>
+                                <li><i class="fas fa-check-circle"></i> Payment Receipts</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="student-portal-service-card">
+                            <h3><i class="fas fa-file-alt"></i> Academic Services</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Download Report Cards</li>
+                                <li><i class="fas fa-check-circle"></i> Online Learning</li>
+                                <li><i class="fas fa-check-circle"></i> Library Access</li>
+                                <li><i class="fas fa-check-circle"></i> Course Materials</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="student-portal-service-card">
+                            <h3><i class="fas fa-tasks"></i> Request Services</h3>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Request a Leave</li>
+                                <li><i class="fas fa-check-circle"></i> Request for Letters</li>
+                                <li><i class="fas fa-check-circle"></i> Anti-Ragging Form</li>
+                                <li><i class="fas fa-check-circle"></i> Submit Feedback</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="student-portal-footer">
+                <p>© 2025 Edusphere Student Portal | All Rights Reserved</p>
+                <p>Centre for Key Education | Version 1.1.25/0.02</p>
+                <div class="student-portal-session-info">
+                    <i class="fas fa-clock"></i>
+                    <span>Self Service</span>
+                </div>
+            </footer>
+        </div>
+        
+        <!-- Faculty Portal Content (Initially Hidden) -->
+        <div class="main-content" id="faculty-portal" style="display: none;">
+            <a href="#" class="back-to-dashboard" id="back-to-dashboard-faculty">
+                <i class="fas fa-arrow-left"></i> Back to Dashboard
+            </a>
+            
+            <header class="faculty-portal-header">
+                <div class="faculty-portal-header-top">
+                    <div class="faculty-portal-logo">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <h1>EduSphere</h1>
+                    </div>
+                    <div class="faculty-portal-user-info">
+                        <div class="faculty-portal-avatar">PJ</div>
+                        <div>
+                            <div>Professor Johnson</div>
+                            <div style="font-size: 12px;">Mathematics Department</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="faculty-portal-welcome-text">
+                    <h2>Welcome to Your Faculty Dashboard</h2>
+                    <p>Here's what's happening with your campus today</p>
+                </div>
+            </header>
+
+            <div class="faculty-portal-dashboard-grid">
+                <div class="faculty-portal-card">
+                    <div class="faculty-portal-card-header">
+                        <div class="faculty-portal-card-title">MATH Dashboard</div>
+                        <div class="faculty-portal-card-icon">
+                            <i class="fas fa-chalkboard"></i>
+                        </div>
+                    </div>
+                    <ul class="faculty-portal-nav-items">
+                        <li class="faculty-portal-nav-item active">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </li>
+                        <li class="faculty-portal-nav-item">
+                            <i class="fas fa-book"></i>
+                            <span>Courses</span>
+                        </li>
+                        <li class="faculty-portal-nav-item">
+                            <i class="fas fa-users"></i>
+                            <span>Students</span>
+                        </li>
+                        <li class="faculty-portal-nav-item">
+                            <i class="fas fa-user-friends"></i>
+                            <span>Faculty</span>
+                        </li>
+                        <li class="faculty-portal-nav-item">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>Schedule</span>
+                        </li>
+                        <li class="faculty-portal-nav-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Performance</span>
+                            <div class="faculty-portal-notification-indicator"></div>
+                        </li>
+                        <li class="faculty-portal-nav-item">
+                            <i class="fas fa-clipboard-list"></i>
+                            <span>Academic</span>
+                        </li>
+                    </ul>
+                    
+                    <div class="faculty-portal-stats-grid">
+                        <div class="faculty-portal-stat-card">
+                            <div class="faculty-portal-stat-label">TOTAL STUDENTS</div>
+                            <div class="faculty-portal-stat-value">248</div>
+                            <div class="faculty-portal-stat-trend faculty-portal-trend-up">
+                                <i class="fas fa-arrow-up"></i>
+                                +12% from last month
+                            </div>
+                        </div>
+                        <div class="faculty-portal-stat-card">
+                            <div class="faculty-portal-stat-label">ATTENDANCE RATE</div>
+                            <div class="faculty-portal-stat-value">94.3%</div>
+                            <div class="faculty-portal-stat-trend faculty-portal-trend-up">
+                                <i class="fas fa-arrow-up"></i>
+                                +2.5% from last week
+                            </div>
+                        </div>
+                        <div class="faculty-portal-stat-card">
+                            <div class="faculty-portal-stat-label">PENDING TASKS</div>
+                            <div class="faculty-portal-stat-value">7</div>
+                            <div class="faculty-portal-stat-trend">
+                                3 due this week
+                            </div>
+                        </div>
+                        <div class="faculty-portal-stat-card">
+                            <div class="faculty-portal-stat-label">COURSES</div>
+                            <div class="faculty-portal-stat-value">5</div>
+                            <div class="faculty-portal-stat-trend">
+                                2 new this semester
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faculty-portal-card">
+                    <div class="faculty-portal-card-header">
+                        <div class="faculty-portal-card-title">Quick Actions</div>
+                        <div class="faculty-portal-card-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                    <div class="faculty-portal-quick-actions">
+                        <div class="faculty-portal-action-btn">
+                            <div class="faculty-portal-action-icon">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <div class="faculty-portal-action-name">Add Student</div>
+                        </div>
+                        <div class="faculty-portal-action-btn">
+                            <div class="faculty-portal-action-icon">
+                                <i class="fas fa-clipboard-check"></i>
+                            </div>
+                            <div class="faculty-portal-action-name">Take Attendance</div>
+                        </div>
+                        <div class="faculty-portal-action-btn">
+                            <div class="faculty-portal-action-icon">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                            <div class="faculty-portal-action-name">Grade Assignments</div>
+                        </div>
+                        <div class="faculty-portal-action-btn">
+                            <div class="faculty-portal-action-icon">
+                                <i class="fas fa-calendar-plus"></i>
+                            </div>
+                            <div class="faculty-portal-action-name">Schedule Class</div>
+                        </div>
+                        <div class="faculty-portal-action-btn">
+                            <div class="faculty-portal-action-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="faculty-portal-action-name">Message Students</div>
+                        </div>
+                        <div class="faculty-portal-action-btn">
+                            <div class="faculty-portal-action-icon">
+                                <i class="fas fa-file-upload"></i>
+                            </div>
+                            <div class="faculty-portal-action-name">Upload Materials</div>
+                        </div>
+                        <div class="faculty-portal-action-btn">
+                            <div class="faculty-portal-action-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <div class="faculty-portal-action-name">View Analytics</div>
+                        </div>
+                        <div class="faculty-portal-action-btn">
+                            <div class="faculty-portal-action-icon">
+                                <i class="fas fa-clipboard-list"></i>
+                            </div>
+                            <div class="faculty-portal-action-name">Create Assignment</div>
+                        </div>
+                    </div>
+                    
+                    <div class="faculty-portal-events-section">
+                        <div class="faculty-portal-events-header">
+                            <div class="faculty-portal-events-title">Upcoming Events</div>
+                            <a href="#" class="faculty-portal-view-all">View All <i class="fas fa-chevron-right"></i></a>
+                        </div>
+                        
+                        <div class="faculty-portal-event-card">
+                            <div class="faculty-portal-event-date">
+                                <div class="faculty-portal-event-day">15</div>
+                                <div class="faculty-portal-event-month">SEP</div>
+                            </div>
+                            <div class="faculty-portal-event-details">
+                                <div class="faculty-portal-event-title">Faculty Meeting</div>
+                                <div class="faculty-portal-event-desc">Quarterly review and planning session</div>
+                                <div class="faculty-portal-event-time">
+                                    <i class="fas fa-clock"></i>
+                                    10:00 AM - 12:00 PM | Conference Room A
+                                </div>
+                            </div>
+                            <div class="faculty-portal-event-actions">
+                                <button class="faculty-portal-event-btn">Details</button>
+                                <button class="faculty-portal-event-btn">RSVP</button>
+                            </div>
+                        </div>
+                        
+                        <div class="faculty-portal-event-card">
+                            <div class="faculty-portal-event-date">
+                                <div class="faculty-portal-event-day">18</div>
+                                <div class="faculty-portal-event-month">SEP</div>
+                            </div>
+                            <div class="faculty-portal-event-details">
+                                <div class="faculty-portal-event-title">Curriculum Development Workshop</div>
+                                <div class="faculty-portal-event-desc">New teaching methodologies and course design</div>
+                                <div class="faculty-portal-event-time">
+                                    <i class="fas fa-clock"></i>
+                                    1:00 PM - 4:00 PM | Learning Center
+                                </div>
+                            </div>
+                            <div class="faculty-portal-event-actions">
+                                <button class="faculty-portal-event-btn">Details</button>
+                                <button class="faculty-portal-event-btn">RSVP</button>
+                            </div>
+                        </div>
+                        
+                        <div class="faculty-portal-event-card">
+                            <div class="faculty-portal-event-date">
+                                <div class="faculty-portal-event-day">22</div>
+                                <div class="faculty-portal-event-month">SEP</div>
+                            </div>
+                            <div class="faculty-portal-event-details">
+                                <div class="faculty-portal-event-title">Midterm Exams Begin</div>
+                                <div class="faculty-portal-event-desc">Fall semester midterm examination period</div>
+                                <div class="faculty-portal-event-time">
+                                    <i class="fas fa-clock"></i>
+                                    All Day | Various Classrooms
+                                </div>
+                            </div>
+                            <div class="faculty-portal-event-actions">
+                                <button class="faculty-portal-event-btn">Details</button>
+                                <button class="faculty-portal-event-btn">Schedule</button>
+                            </div>
+                        </div>
+                        
+                        <div class="faculty-portal-event-card">
+                            <div class="faculty-portal-event-date">
+                                <div class="faculty-portal-event-day">25</div>
+                                <div class="faculty-portal-event-month">SEP</div>
+                            </div>
+                            <div class="faculty-portal-event-details">
+                                <div class="faculty-portal-event-title">Department Social</div>
+                                <div class="faculty-portal-event-desc">Welcome event for new faculty members</div>
+                                <div class="faculty-portal-event-time">
+                                    <i class="fas fa-clock"></i>
+                                    5:00 PM - 7:00 PM | Faculty Lounge
+                                </div>
+                            </div>
+                            <div class="faculty-portal-event-actions">
+                                <button class="faculty-portal-event-btn">Details</button>
+                                <button class="faculty-portal-event-btn">RSVP</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faculty-portal-info-section">
+                <div class="faculty-portal-info-content">
+                    <h3>Faculty Dashboard Overview</h3>
+                    <p>This comprehensive portal provides you with complete access to all teaching resources, student information, and departmental tools. Monitor your courses, track student performance, and manage your academic responsibilities from one centralized location.</p>
+                    
+                    <div class="faculty-portal-overview-grid">
+                        <div class="faculty-portal-overview-card">
+                            <h4><i class="fas fa-book-open"></i> Course Management</h4>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> View and manage all your courses</li>
+                                <li><i class="fas fa-check-circle"></i> Access course materials and resources</li>
+                                <li><i class="fas fa-check-circle"></i> Update syllabi and course outlines</li>
+                                <li><i class="fas fa-check-circle"></i> Monitor enrollment numbers and waitlists</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="faculty-portal-overview-card">
+                            <h4><i class="fas fa-chart-line"></i> Analytics & Reporting</h4>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> Track student performance metrics</li>
+                                <li><i class="fas fa-check-circle"></i> Generate grade distribution reports</li>
+                                <li><i class="fas fa-check-circle"></i> Monitor attendance trends</li>
+                                <li><i class="fas fa-check-circle"></i> Export data for departmental review</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="faculty-portal-overview-card">
+                            <h4><i class="fas fa-calendar-alt"></i> Scheduling & Events</h4>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i> View your teaching schedule</li>
+                                <li><i class="fas fa-check-circle"></i> Manage office hours</li>
+                                <li><i class="fas fa-check-circle"></i> RSVP to department events</li>
+                                <li><i class="fas fa-check-circle"></i> Schedule student appointments</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 25px;">
+                        <h4>Recent Activities</h4>
+                        <ul style="list-style: none; margin-top: 10px;">
+                            <li style="padding: 10px; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                                <span>Updated Calculus I syllabus - Today, 9:30 AM</span>
+                            </li>
+                            <li style="padding: 10px; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: var(--success);"></i>
+                                <span>Graded Linear Algebra assignments - Yesterday, 4:15 PM</span>
+                            </li>
+                            <li style="padding: 10px; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-exclamation-circle" style="color: var(--warning);"></i>
+                                <span>Student attendance alert: MATH 201 - Monday, 2:30 PM</span>
+                            </li>
+                            <li style="padding: 10px; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-calendar-plus" style="color: var(--accent);"></i>
+                                <span>Scheduled extra office hours for exam week - Last Friday</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="faculty-portal-footer">
+                <p>© 2025 Edusphere Faculty Portal | All Rights Reserved</p>
+                <p>Mathematics Department | Version 2.1.5</p>
+                <div class="faculty-portal-session-info">
+                    <i class="fas fa-clock"></i>
+                    <span>Faculty Self Services</span>
+                </div>
+            </footer>
+        </div>
+    </div>
+    
+    <!-- Voice Assistant -->
+    <a href="#" class="voice-assistant">
+        <i class="fas fa-microphone"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
